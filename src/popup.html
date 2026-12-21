@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MP4 to MP3 Converter Demo</title>
+<link rel="stylesheet" href="popup.css">
+<script src="popup.js" defer></script>
+</head>
+<body>
+<header class="flow-header"><span>QUICK CONVERSION PREVIEW</span><h1>MP4 to MP3 Converter</h1></header><div class="flow-cards"><section><div class="file-icon">▶</div><small>FROM</small><strong>MP4</strong><span>Video recording</span></section><b class="flow-arrow">→</b><section><div class="audio-icon">♪</div><small>TO</small><strong>MP3</strong><span>Listening file</span></section></div><div class="settings-row"><label for="flow-quality">Audio bitrate</label><select id="flow-quality"><option>128 kbps</option><option selected>192 kbps</option><option>256 kbps</option><option>320 kbps</option></select></div><button class="expand" id="scope-toggle" aria-expanded="false">Choose example scope <span>+</span></button><div class="scope" id="scope" hidden><label><input type="radio" name="scope" value="Whole track" checked> Whole track</label><label><input type="radio" name="scope" value="First 10 seconds"> First 10 seconds</label></div><button data-demo-primary class="blue-action">Preview MP3 setup</button><p data-demo-status role="status" aria-live="polite">No file is needed to explore this demo.</p>
+<p class="demo-disclosure">Interface demo — audio is not processed.</p>
+<a class="working-link" href="https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk" target="_blank" rel="noopener noreferrer">Get the working extension ↗</a>
+</body>
+</html>
